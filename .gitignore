@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+data/*.db
+data/*.db-*
+screenshots/*.png
+exports/*.csv
+exports/*.md
+
+streamlit.log
+streamlit.err.log
